@@ -5,7 +5,7 @@ import { ShaderGradient, ShaderGradientCanvas } from '@shadergradient/react';
 import { useMediaQuery } from '@/components/use-media-query';
 import MotionDrawer from '@/components/ui/motion-drawer';
 import CalEmbed from '@/components/cal-embed';
-import { Link02, Link03 } from '@/components/prsui/link';
+import { Link03 } from '@/components/prsui/link';
 import { getCalApi } from '@calcom/embed-react';
 
 export const HeroDigitalSuccess = () => {
@@ -116,24 +116,24 @@ export const HeroDigitalSuccess = () => {
                     className="h-4 w-auto md:h-5"
                   />
                 </div>
-                <Link02
+                <a
                   href="#"
                   className="block rounded-sm p-2 hover:bg-neutral-100 hover:text-black"
                 >
                   Our Service
-                </Link02>
-                <Link02
+                </a>
+                <a
                   href="#"
                   className="block rounded-sm p-2 hover:bg-neutral-100 hover:text-black"
                 >
                   About Us
-                </Link02>
-                <Link02
+                </a>
+                <a
                   href="/contact"
                   className="block rounded-sm p-2 hover:bg-neutral-100 hover:text-black"
                 >
                   Contact
-                </Link02>
+                </a>
               </nav>
             </MotionDrawer>
             <CalEmbed
