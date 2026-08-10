@@ -1,0 +1,51 @@
+{
+  "cli_version": "0.9.0",
+  "checkpoint_id": "6a45294f1f98",
+  "session_id": "ses_0150c81d2ffewQV262bkp6PPlj",
+  "strategy": "manual-commit",
+  "created_at": "2026-08-10T16:24:15.717933321Z",
+  "branch": "pranjal/link",
+  "checkpoints_count": 1,
+  "save_step_count": 2,
+  "files_touched": [
+    "app/contact/page.tsx",
+    "components/faq-accordion.tsx",
+    "components/footer-bold.tsx",
+    "components/hero-digital-success.tsx"
+  ],
+  "agent": "OpenCode",
+  "model": "deepseek-v4-flash-free",
+  "turn_id": "434e5c515ddb",
+  "compact_transcript_start": 0,
+  "token_usage": {
+    "input_tokens": 205336,
+    "cache_creation_tokens": 0,
+    "cache_read_tokens": 3144320,
+    "output_tokens": 25413,
+    "api_call_count": 74
+  },
+  "session_metrics": {
+    "turn_count": 8
+  },
+  "initial_attribution": {
+    "calculated_at": "2026-08-10T16:24:15.687477369Z",
+    "agent_lines": 22,
+    "agent_removed": 29,
+    "human_added": 4,
+    "human_modified": 3,
+    "human_removed": 0,
+    "total_committed": 29,
+    "total_lines_changed": 62,
+    "agent_percentage": 82.25806451612904,
+    "metric_version": 2
+  },
+  "prompt_attributions": [
+    {
+      "checkpoint_number": 2,
+      "user_lines_added": 0,
+      "user_lines_removed": 0,
+      "agent_lines_added": 0,
+      "agent_lines_removed": 0
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+add testimonial on home page, i already have @components/testimonial10.tsx but can customize or not use it if its not good
