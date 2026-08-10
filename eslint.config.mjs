@@ -14,6 +14,10 @@ const eslintConfig = defineConfig([
     'next-env.d.ts',
     '.opencode/plugins/entire.ts',
     '.pi/extensions/entire/index.ts',
+    // Vendored agent tooling / skill scripts are not project code.
+    '.pi/**',
+    '.claude/**',
+    '.opencode/**',
   ]),
 ]);
 
