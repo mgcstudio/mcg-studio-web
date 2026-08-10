@@ -1,0 +1,132 @@
+{
+  "info": {
+    "id": "ses_015119e3cffe4EyCFWglLvMR6Y",
+    "slug": "calm-knight",
+    "projectID": "e69bb79435fab1fc7fd65b8240593688780c0c6a",
+    "directory": "/home/himmel/work/mgc-studio-web",
+    "path": "",
+    "title": "New session - 2026-08-10T09:08:38.979Z",
+    "agent": "build",
+    "model": {
+      "id": "deepseek-v4-flash-free",
+      "providerID": "opencode",
+      "variant": "max"
+    },
+    "version": "1.18.16",
+    "summary": {
+      "additions": 0,
+      "deletions": 0,
+      "files": 0
+    },
+    "cost": 0,
+    "tokens": {
+      "input": 0,
+      "output": 0,
+      "reasoning": 0,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    },
+    "time": {
+      "created": 1786352918979,
+      "updated": 1786352919686
+    }
+  },
+  "messages": [
+    {
+      "info": {
+        "role": "user",
+        "time": {
+          "created": 1786352919036
+        },
+        "agent": "build",
+        "model": {
+          "providerID": "opencode",
+          "modelID": "deepseek-v4-flash-free",
+          "variant": "max"
+        },
+        "summary": {
+          "diffs": []
+        },
+        "id": "msg_feaee61fc001rpVgCZ0PL1aynY",
+        "sessionID": "ses_015119e3cffe4EyCFWglLvMR6Y"
+      },
+      "parts": [
+        {
+          "type": "text",
+          "text": "add testimonial on home page, i already have @components/testimonial10.tsx but can customize or not use it if its not good",
+          "id": "prt_feaee626d001NZSj6KIg66odpU",
+          "sessionID": "ses_015119e3cffe4EyCFWglLvMR6Y",
+          "messageID": "msg_feaee61fc001rpVgCZ0PL1aynY"
+        },
+        {
+          "type": "text",
+          "synthetic": true,
+          "text": "Called the Read tool with the following input: {\"filePath\":\"/home/himmel/work/mgc-studio-web/components/testimonial10.tsx\"}",
+          "id": "prt_feaee626d002jNPU4zibpHHpNG",
+          "sessionID": "ses_015119e3cffe4EyCFWglLvMR6Y",
+          "messageID": "msg_feaee61fc001rpVgCZ0PL1aynY"
+        },
+        {
+          "type": "text",
+          "synthetic": true,
+          "text": "<path>/home/himmel/work/mgc-studio-web/components/testimonial10.tsx</path>\n<type>file</type>\n<content>\n1: import { Avatar, AvatarFallback, AvatarImage } from \"@/components/ui/avatar\";\n2: import { cn } from \"@/lib/utils\";\n3: \n4: interface Testimonial10Props {\n5:   className?: string;\n6:   quote?: string;\n7:   author?: {\n8:     name: string;\n9:     role: string;\n10:     avatar: {\n11:       src: string;\n12:       alt: string;\n13:       className?: string;\n14:     };\n15:   };\n16: }\n17: \n18: const Testimonial10 = ({\n19:   className,\n20:   quote = \"Lorem ipsum dolor sit amet consectetur adipisicing elit. Elig doloremque mollitia fugiat omnis! Porro facilis quo animi consequatur. Explicabo.\",\n21:   author = {\n22:     name: \"Customer Name\",\n23:     role: \"Role\",\n24:     avatar: {\n25:       src: \"https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar-1.webp\",\n26:       alt: \"Customer Name\",\n27:     },\n28:   },\n29: }: Testimonial10Props) => {\n30:   return (\n31:     <section className={cn(\"py-32\", className)}>\n32:       <div className=\"container\">\n33:         <div className=\"flex flex-col items-center text-center\">\n34:           <p className=\"mb-16 max-w-4xl px-8 font-medium lg:text-3xl\">\n35:             &ldquo;{quote}&rdquo;\n36:           </p>\n37:           <div className=\"flex items-center gap-2 md:gap-4\">\n38:             <Avatar className=\"size-12 md:size-16\">\n39:               <AvatarImage src={author.avatar.src} alt={author.avatar.alt} />\n40:               <AvatarFallback>{author.name}</AvatarFallback>\n41:             </Avatar>\n42:             <div className=\"text-left\">\n43:               <p className=\"text-sm font-medium md:text-base\">{author.name}</p>\n44:               <p className=\"text-sm text-muted-foreground md:text-base\">\n45:                 {author.role}\n46:               </p>\n47:             </div>\n48:           </div>\n49:         </div>\n50:       </div>\n51:     </section>\n52:   );\n53: };\n54: \n55: export { Testimonial10 };\n\n(End of file - total 55 lines)\n</content>",
+          "id": "prt_feaee626d003v1zCK4h83F2lbh",
+          "sessionID": "ses_015119e3cffe4EyCFWglLvMR6Y",
+          "messageID": "msg_feaee61fc001rpVgCZ0PL1aynY"
+        },
+        {
+          "type": "file",
+          "mime": "text/plain",
+          "filename": "components/testimonial10.tsx",
+          "url": "file:///home/himmel/work/mgc-studio-web/components/testimonial10.tsx",
+          "source": {
+            "text": {
+              "value": "@components/testimonial10.tsx",
+              "start": 45,
+              "end": 74
+            },
+            "type": "file",
+            "path": "components/testimonial10.tsx"
+          },
+          "id": "prt_feaee626d004hsliAaJlgvVMt1",
+          "sessionID": "ses_015119e3cffe4EyCFWglLvMR6Y",
+          "messageID": "msg_feaee61fc001rpVgCZ0PL1aynY"
+        }
+      ]
+    },
+    {
+      "info": {
+        "parentID": "msg_feaee61fc001rpVgCZ0PL1aynY",
+        "role": "assistant",
+        "mode": "build",
+        "agent": "build",
+        "variant": "max",
+        "path": {
+          "cwd": "/home/himmel/work/mgc-studio-web",
+          "root": "/home/himmel/work/mgc-studio-web"
+        },
+        "cost": 0,
+        "tokens": {
+          "input": 0,
+          "output": 0,
+          "reasoning": 0,
+          "cache": {
+            "read": 0,
+            "write": 0
+          }
+        },
+        "modelID": "deepseek-v4-flash-free",
+        "providerID": "opencode",
+        "time": {
+          "created": 1786352919448,
+          "completed": 1786352922916
+        },
+        "id": "msg_feaee6398001bfJeZZWeXkutvA",
+        "sessionID": "ses_015119e3cffe4EyCFWglLvMR6Y"
+      },
+      "parts": []
+    }
+  ]
+}
