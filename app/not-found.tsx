@@ -1,4 +1,4 @@
-import { Link05 } from '@/components/prsui/link';
+import { Link03 } from '@/components/prsui/link';
 
 export default function NotFound() {
   return (
@@ -18,12 +18,12 @@ export default function NotFound() {
           The page doesn&apos;t exist or something went wrong on our end.
         </p>
 
-        <Link05
+        <Link03
           href="/"
-          className="inline-flex rounded-full border border-zinc-800 bg-zinc-900 px-6 py-3 text-sm font-medium text-zinc-100 before:rounded-full"
+          className="mt-2 text-sm font-medium tracking-wide text-zinc-200 uppercase"
         >
           Go back home
-        </Link05>
+        </Link03>
       </div>
     </main>
   );
