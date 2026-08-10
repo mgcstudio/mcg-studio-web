@@ -5,6 +5,7 @@ import { ShaderGradient, ShaderGradientCanvas } from '@shadergradient/react';
 import { useMediaQuery } from '@/components/use-media-query';
 import MotionDrawer from '@/components/ui/motion-drawer';
 import CalEmbed from '@/components/cal-embed';
+import { Link02, Link03 } from '@/components/prsui/link';
 import { getCalApi } from '@calcom/embed-react';
 
 export const HeroDigitalSuccess = () => {
@@ -113,24 +114,24 @@ export const HeroDigitalSuccess = () => {
                     className="h-4 w-auto md:h-5"
                   />
                 </div>
-                <a
+                <Link02
                   href="#"
                   className="block rounded-sm p-2 hover:bg-neutral-100 hover:text-black"
                 >
                   Our Service
-                </a>
-                <a
+                </Link02>
+                <Link02
                   href="#"
                   className="block rounded-sm p-2 hover:bg-neutral-100 hover:text-black"
                 >
                   About Us
-                </a>
-                <a
+                </Link02>
+                <Link02
                   href="/contact"
                   className="block rounded-sm p-2 hover:bg-neutral-100 hover:text-black"
                 >
                   Contact
-                </a>
+                </Link02>
               </nav>
             </MotionDrawer>
             <CalEmbed
@@ -156,15 +157,9 @@ export const HeroDigitalSuccess = () => {
             </div>
 
             <nav className="hidden items-center gap-12 text-sm font-medium text-white md:flex">
-              <a href="#" className="transition hover:text-white">
-                Our Services
-              </a>
-              <a href="#" className="transition hover:text-white">
-                About Us
-              </a>
-              <a href="/contact" className="transition hover:text-white">
-                Contact
-              </a>
+              <Link03 href="#">Our Services</Link03>
+              <Link03 href="#">About Us</Link03>
+              <Link03 href="/contact">Contact</Link03>
             </nav>
             <CalEmbed
               calLink={process.env.NEXT_PUBLIC_CAL_BOOK_A_CALL || ''}

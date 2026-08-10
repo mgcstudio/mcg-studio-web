@@ -1,5 +1,6 @@
 import { Accordion } from '@/components/prsui/accordion';
 import type { AccordionItem } from '@/components/prsui/accordion';
+import { Link03 } from '@/components/prsui/link';
 
 const FAQ_ITEMS: AccordionItem[] = [
   {
@@ -48,12 +49,12 @@ export const FaqAccordion = () => {
           <p className="text-base leading-relaxed text-zinc-500">
             Everything you need to know about working with MGC Studio.
             Can&apos;t find your answer?{' '}
-            <a
+            <Link03
               href="/contact"
-              className="font-medium text-zinc-900 underline decoration-red-500 underline-offset-4 transition-colors hover:text-red-500"
+              className="inline-flex font-medium text-zinc-900"
             >
               Get in touch
-            </a>
+            </Link03>
             .
           </p>
         </div>
