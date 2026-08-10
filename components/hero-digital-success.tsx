@@ -1,5 +1,6 @@
 'use client';
 import React, { Suspense, useEffect, useRef, useState } from 'react';
+import Image from 'next/image';
 import { ShaderGradient, ShaderGradientCanvas } from '@shadergradient/react';
 import { useMediaQuery } from '@/components/use-media-query';
 import MotionDrawer from '@/components/ui/motion-drawer';
@@ -104,9 +105,11 @@ export const HeroDigitalSuccess = () => {
             >
               <nav className="space-y-4">
                 <div className="flex items-center gap-2 text-white">
-                  <img
+                  <Image
                     src="/MGCSTUDIO.svg"
                     alt="MGC Studio Logo"
+                    width={80}
+                    height={20}
                     className="h-4 w-auto md:h-5"
                   />
                 </div>
@@ -143,9 +146,11 @@ export const HeroDigitalSuccess = () => {
         {!isMobile && (
           <header className="relative flex items-center justify-between p-4 px-10">
             <div className="flex items-center gap-2">
-              <img
+              <Image
                 src="/MGCSTUDIO.svg"
                 alt="MGC Studio Logo"
+                width={96}
+                height={24}
                 className="h-5 w-auto md:h-6"
               />
             </div>
@@ -186,11 +191,13 @@ export const HeroDigitalSuccess = () => {
                 calLink={process.env.NEXT_PUBLIC_CAL_BOOK_A_CALL || ''}
                 className="group relative flex cursor-pointer items-center gap-3 overflow-hidden rounded-full bg-white px-5 py-3 text-base font-medium text-black shadow-[0_0_20px_rgba(255,60,60,0.4)] transition-shadow hover:shadow-[0_0_30px_rgba(255,60,60,0.6)] md:px-8 md:py-4 md:text-lg"
               >
-                <img
+                <Image
                   src="https://picsum.photos/seed/ds/50"
-                  className="h-5 w-5 rounded-full md:h-6 md:w-6"
                   alt="Digital Success Hero Image"
-                  loading="lazy"
+                  width={50}
+                  height={50}
+                  className="h-5 w-5 rounded-full md:h-6 md:w-6"
+                  loading="eager"
                   decoding="async"
                 />
                 Book a Call

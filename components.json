@@ -25,6 +25,7 @@
     "@ui-layouts": "https://ui-layouts.com/r/{name}.json",
     "@aceternity": "https://ui.aceternity.com/registry/{name}.json",
     "@shadcnblocks": "https://shadcnblocks.com/r/{name}.json",
-    "@skiper-ui": "https://skiper-ui.com/registry/{name}.json"
+    "@skiper-ui": "https://skiper-ui.com/registry/{name}.json",
+    "@systaliko-ui": "https://systaliko-ui.vercel.app/r/{name}.json"
   }
 }
