@@ -1,0 +1,26 @@
+{
+  "cli_version": "0.9.0",
+  "checkpoint_id": "91e4851daf9b",
+  "strategy": "manual-commit",
+  "branch": "pranjal/menu",
+  "checkpoints_count": 1,
+  "files_touched": [
+    "components/hero-digital-success.tsx"
+  ],
+  "sessions": [
+    {
+      "metadata": "/91/e4851daf9b/0/metadata.json",
+      "transcript": "/91/e4851daf9b/0/full.jsonl",
+      "compact_transcript": "/91/e4851daf9b/0/transcript.jsonl",
+      "content_hash": "/91/e4851daf9b/0/content_hash.txt",
+      "prompt": ""
+    }
+  ],
+  "token_usage": {
+    "input_tokens": 35642,
+    "cache_creation_tokens": 0,
+    "cache_read_tokens": 1317120,
+    "output_tokens": 12622,
+    "api_call_count": 44
+  }
+}
