@@ -1,5 +1,6 @@
 import { Mail } from 'lucide-react';
 import type { Metadata } from 'next';
+import { Link03 } from '@/components/prsui/link';
 
 export const metadata: Metadata = {
   title: 'Contact',
@@ -21,12 +22,12 @@ export default function ContactPage() {
           <h1 className="text-sm font-medium tracking-widest text-zinc-500 uppercase">
             Get in touch
           </h1>
-          <a
+          <Link03
             href="mailto:reachmgcstudio@gmail.com"
-            className="font-sans text-2xl font-medium tracking-tight text-white transition-colors hover:text-zinc-400 sm:text-3xl"
+            className="inline-flex font-sans text-2xl font-medium tracking-tight text-white sm:text-3xl"
           >
             reachmgcstudio@gmail.com
-          </a>
+          </Link03>
         </div>
 
         <p className="max-w-sm text-sm leading-relaxed text-zinc-500">

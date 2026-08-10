@@ -1,5 +1,7 @@
 'use client';
 
+import { Link01, Link02, Link03 } from '@/components/prsui/link';
+
 export const BoldFooter = () => {
   return (
     <footer className="font-dmSans min-h-screen w-full overflow-hidden border-t border-zinc-200 bg-white text-zinc-900">
@@ -9,12 +11,12 @@ export const BoldFooter = () => {
             <h2 className="mb-6 text-3xl font-bold tracking-tight text-pretty">
               Have a project in mind? Let&apos;s build something exceptional.
             </h2>
-            <a
+            <Link03
               href="mailto:reachmgcstudio@gmail.com"
-              className="border-b-2 border-zinc-900 pb-1 text-lg font-medium transition-all hover:border-zinc-500 hover:text-zinc-500"
+              className="inline-flex text-lg font-medium text-zinc-900"
             >
               reachmgcstudio@gmail.com
-            </a>
+            </Link03>
           </div>
 
           <div className="grid grid-cols-3 gap-12 sm:gap-24">
@@ -32,12 +34,12 @@ export const BoldFooter = () => {
                 Social
               </p>
               <nav className="flex flex-col gap-2">
-                <a
+                <Link01
                   href="https://www.instagram.com/mgcstudio.in"
-                  className="text-sm font-medium hover:underline"
+                  className="text-sm font-medium"
                 >
                   Instagram
-                </a>
+                </Link01>
               </nav>
             </div>
             <div>
@@ -45,12 +47,9 @@ export const BoldFooter = () => {
                 Quick Links
               </p>
               <nav className="flex flex-col gap-2">
-                <a
-                  href="/contact"
-                  className="text-sm font-medium hover:underline"
-                >
+                <Link02 href="/contact" className="text-sm font-medium">
                   Contact
-                </a>
+                </Link02>
               </nav>
             </div>
           </div>
