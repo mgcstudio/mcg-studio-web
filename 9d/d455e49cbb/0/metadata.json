@@ -1,0 +1,80 @@
+{
+  "cli_version": "0.9.0",
+  "checkpoint_id": "9dd455e49cbb",
+  "session_id": "ses_0150c81d2ffewQV262bkp6PPlj",
+  "strategy": "manual-commit",
+  "created_at": "2026-08-10T16:01:37.183465245Z",
+  "branch": "pranjal/new",
+  "checkpoints_count": 2,
+  "save_step_count": 3,
+  "files_touched": [
+    "app/page.tsx",
+    "components.json",
+    "components/hero-digital-success.tsx",
+    "components/services-slideshow.tsx",
+    "components/systaliko-ui/slideshow.tsx",
+    "eslint.config.mjs",
+    "next.config.ts"
+  ],
+  "agent": "OpenCode",
+  "model": "deepseek-v4-flash-free",
+  "turn_id": "434e5c515ddb",
+  "compact_transcript_start": 0,
+  "token_usage": {
+    "input_tokens": 205336,
+    "cache_creation_tokens": 0,
+    "cache_read_tokens": 3144320,
+    "output_tokens": 25413,
+    "api_call_count": 74
+  },
+  "session_metrics": {
+    "turn_count": 7
+  },
+  "initial_attribution": {
+    "calculated_at": "2026-08-10T16:01:37.150526227Z",
+    "agent_lines": 131,
+    "agent_removed": 7,
+    "human_added": 730,
+    "human_modified": 5,
+    "human_removed": 0,
+    "total_committed": 866,
+    "total_lines_changed": 873,
+    "agent_percentage": 15.807560137457044,
+    "metric_version": 2
+  },
+  "prompt_attributions": [
+    {
+      "checkpoint_number": 2,
+      "user_lines_added": 430,
+      "user_lines_removed": 1,
+      "agent_lines_added": 0,
+      "agent_lines_removed": 0,
+      "user_added_per_file": {
+        ".impeccable/config.local.json": 5,
+        "components.json": 2,
+        "components/systaliko-ui/slideshow.tsx": 126,
+        "components/systaliko-ui/text-stagger-hover.tsx": 175,
+        "components/systaliko-ui/utils/animation-variants.tsx": 39,
+        "components/systaliko-ui/utils/set-stagger-direction.ts": 39,
+        "components/systaliko-ui/utils/split-text.ts": 44
+      },
+      "user_removed_per_file": {
+        "components.json": 1
+      }
+    },
+    {
+      "checkpoint_number": 3,
+      "user_lines_added": 302,
+      "user_lines_removed": 0,
+      "agent_lines_added": 260,
+      "agent_lines_removed": 8,
+      "user_added_per_file": {
+        ".impeccable/config.local.json": 5,
+        "components/systaliko-ui/text-stagger-hover.tsx": 175,
+        "components/systaliko-ui/utils/animation-variants.tsx": 39,
+        "components/systaliko-ui/utils/set-stagger-direction.ts": 39,
+        "components/systaliko-ui/utils/split-text.ts": 44
+      }
+    }
+  ]
+}

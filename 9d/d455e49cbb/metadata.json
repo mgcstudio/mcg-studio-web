@@ -1,0 +1,32 @@
+{
+  "cli_version": "0.9.0",
+  "checkpoint_id": "9dd455e49cbb",
+  "strategy": "manual-commit",
+  "branch": "pranjal/new",
+  "checkpoints_count": 2,
+  "files_touched": [
+    "app/page.tsx",
+    "components.json",
+    "components/hero-digital-success.tsx",
+    "components/services-slideshow.tsx",
+    "components/systaliko-ui/slideshow.tsx",
+    "eslint.config.mjs",
+    "next.config.ts"
+  ],
+  "sessions": [
+    {
+      "metadata": "/9d/d455e49cbb/0/metadata.json",
+      "transcript": "/9d/d455e49cbb/0/full.jsonl",
+      "compact_transcript": "/9d/d455e49cbb/0/transcript.jsonl",
+      "content_hash": "/9d/d455e49cbb/0/content_hash.txt",
+      "prompt": "/9d/d455e49cbb/0/prompt.txt"
+    }
+  ],
+  "token_usage": {
+    "input_tokens": 205336,
+    "cache_creation_tokens": 0,
+    "cache_read_tokens": 3144320,
+    "output_tokens": 25413,
+    "api_call_count": 74
+  }
+}
