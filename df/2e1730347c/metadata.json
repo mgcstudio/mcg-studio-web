@@ -3,7 +3,7 @@
   "checkpoint_id": "df2e1730347c",
   "strategy": "manual-commit",
   "branch": "pranjal/new",
-  "checkpoints_count": 5,
+  "checkpoints_count": 9,
   "files_touched": [
     "app/page.tsx",
     "components.json",
@@ -27,6 +27,13 @@
       "compact_transcript": "/df/2e1730347c/0/transcript.jsonl",
       "content_hash": "/df/2e1730347c/0/content_hash.txt",
       "prompt": "/df/2e1730347c/0/prompt.txt"
+    },
+    {
+      "metadata": "/df/2e1730347c/1/metadata.json",
+      "transcript": "/df/2e1730347c/1/full.jsonl",
+      "compact_transcript": "/df/2e1730347c/1/transcript.jsonl",
+      "content_hash": "/df/2e1730347c/1/content_hash.txt",
+      "prompt": "/df/2e1730347c/1/prompt.txt"
     }
   ],
   "token_usage": {
@@ -34,6 +41,6 @@
     "cache_creation_tokens": 0,
     "cache_read_tokens": 1526912,
     "output_tokens": 14151,
-    "api_call_count": 47
+    "api_call_count": 49
   }
 }

@@ -1,0 +1,170 @@
+{
+  "info": {
+    "id": "ses_015101e63ffeJgxk5Fxo7RjFCe",
+    "slug": "misty-eagle",
+    "projectID": "e69bb79435fab1fc7fd65b8240593688780c0c6a",
+    "directory": "/home/himmel/work/mgc-studio-web",
+    "path": "",
+    "title": "New session - 2026-08-10T09:10:17.244Z",
+    "agent": "build",
+    "model": {
+      "id": "deepseek-v4-flash-free",
+      "providerID": "opencode",
+      "variant": "high"
+    },
+    "version": "1.18.16",
+    "summary": {
+      "additions": 0,
+      "deletions": 0,
+      "files": 0
+    },
+    "cost": 0,
+    "tokens": {
+      "input": 0,
+      "output": 0,
+      "reasoning": 0,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    },
+    "permission": [
+      {
+        "permission": "*",
+        "pattern": "*",
+        "action": "allow"
+      }
+    ],
+    "time": {
+      "created": 1786353017244,
+      "updated": 1786353120315
+    }
+  },
+  "messages": [
+    {
+      "info": {
+        "role": "user",
+        "time": {
+          "created": 1786353017358
+        },
+        "agent": "build",
+        "model": {
+          "providerID": "opencode",
+          "modelID": "deepseek-v4-flash-free",
+          "variant": "high"
+        },
+        "summary": {
+          "diffs": []
+        },
+        "id": "msg_feaefe20e001TFHy8zfhkNhODU",
+        "sessionID": "ses_015101e63ffeJgxk5Fxo7RjFCe"
+      },
+      "parts": [
+        {
+          "type": "text",
+          "text": "add testimonial on home page, i already have @components/testimonial10.tsx but can customize or not use it if its not good",
+          "id": "prt_feaefe218001YLGzdHM50MiJRc",
+          "sessionID": "ses_015101e63ffeJgxk5Fxo7RjFCe",
+          "messageID": "msg_feaefe20e001TFHy8zfhkNhODU"
+        }
+      ]
+    },
+    {
+      "info": {
+        "parentID": "msg_feaefe20e001TFHy8zfhkNhODU",
+        "role": "assistant",
+        "mode": "build",
+        "agent": "build",
+        "variant": "high",
+        "path": {
+          "cwd": "/home/himmel/work/mgc-studio-web",
+          "root": "/home/himmel/work/mgc-studio-web"
+        },
+        "cost": 0,
+        "tokens": {
+          "input": 0,
+          "output": 0,
+          "reasoning": 0,
+          "cache": {
+            "read": 0,
+            "write": 0
+          }
+        },
+        "modelID": "deepseek-v4-flash-free",
+        "providerID": "opencode",
+        "time": {
+          "created": 1786353018028,
+          "completed": 1786353113481
+        },
+        "error": {
+          "name": "MessageAbortedError",
+          "data": {
+            "message": "Aborted"
+          }
+        },
+        "id": "msg_feaefe4ac001K1x48X8xnqWZ9U",
+        "sessionID": "ses_015101e63ffeJgxk5Fxo7RjFCe"
+      },
+      "parts": []
+    },
+    {
+      "info": {
+        "role": "user",
+        "time": {
+          "created": 1786353119927
+        },
+        "agent": "build",
+        "model": {
+          "providerID": "opencode",
+          "modelID": "deepseek-v4-flash-free",
+          "variant": "high"
+        },
+        "summary": {
+          "diffs": []
+        },
+        "id": "msg_feaf172b7001PbCXcHiu4Gimkz",
+        "sessionID": "ses_015101e63ffeJgxk5Fxo7RjFCe"
+      },
+      "parts": [
+        {
+          "type": "text",
+          "text": "add testimonial on home page, i already have @components/testimonial10.tsx but can customize or not use it if its not good",
+          "id": "prt_feaf172bb001VETSZHHPHx3Vw4",
+          "sessionID": "ses_015101e63ffeJgxk5Fxo7RjFCe",
+          "messageID": "msg_feaf172b7001PbCXcHiu4Gimkz"
+        }
+      ]
+    },
+    {
+      "info": {
+        "parentID": "msg_feaf172b7001PbCXcHiu4Gimkz",
+        "role": "assistant",
+        "mode": "build",
+        "agent": "build",
+        "variant": "high",
+        "path": {
+          "cwd": "/home/himmel/work/mgc-studio-web",
+          "root": "/home/himmel/work/mgc-studio-web"
+        },
+        "cost": 0,
+        "tokens": {
+          "input": 0,
+          "output": 0,
+          "reasoning": 0,
+          "cache": {
+            "read": 0,
+            "write": 0
+          }
+        },
+        "modelID": "deepseek-v4-flash-free",
+        "providerID": "opencode",
+        "time": {
+          "created": 1786353120229
+        },
+        "id": "msg_feaf173e5001vZb3PrZUsFwMWR",
+        "sessionID": "ses_015101e63ffeJgxk5Fxo7RjFCe"
+      },
+      "parts": []
+    }
+  ]
+}

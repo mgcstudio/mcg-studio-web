@@ -1,0 +1,4 @@
+{"v":1,"agent":"opencode","cli_version":"0.9.0","type":"user","ts":"2026-08-10T09:10:17.358Z","content":[{"id":"prt_feaefe218001YLGzdHM50MiJRc","text":"add testimonial on home page, i already have @components/testimonial10.tsx but can customize or not use it if its not good"}]}
+{"v":1,"agent":"opencode","cli_version":"0.9.0","type":"assistant","ts":"2026-08-10T09:10:18.028Z","id":"msg_feaefe4ac001K1x48X8xnqWZ9U","content":[]}
+{"v":1,"agent":"opencode","cli_version":"0.9.0","type":"user","ts":"2026-08-10T09:11:59.927Z","content":[{"id":"prt_feaf172bb001VETSZHHPHx3Vw4","text":"add testimonial on home page, i already have @components/testimonial10.tsx but can customize or not use it if its not good"}]}
+{"v":1,"agent":"opencode","cli_version":"0.9.0","type":"assistant","ts":"2026-08-10T09:12:00.229Z","id":"msg_feaf173e5001vZb3PrZUsFwMWR","content":[]}
