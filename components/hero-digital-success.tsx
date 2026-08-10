@@ -45,7 +45,9 @@ export const HeroDigitalSuccess = () => {
             height: '100vh',
             opacity: 0.6,
           }}
-          lazyLoad={false}
+          lazyLoad
+          threshold={0.05}
+          rootMargin="0px 0px 300px 0px"
           pixelDensity={isMobile ? 0.7 : 1}
           pointerEvents="none"
         >
