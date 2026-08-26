@@ -1,6 +1,6 @@
-import { Mail } from 'lucide-react';
 import type { Metadata } from 'next';
-import { Link03 } from '@/components/prsui/link';
+import { ArrowLeft, ArrowUpRight } from 'lucide-react';
+import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: 'Contact',
@@ -12,27 +12,50 @@ export const metadata: Metadata = {
 
 export default function ContactPage() {
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center bg-zinc-950 px-4 font-sans">
-      <div className="flex flex-col items-center gap-8 text-center">
-        <div className="rounded-full border border-zinc-800 bg-zinc-900 p-6">
-          <Mail className="h-10 w-10 text-zinc-100" strokeWidth={1.5} />
-        </div>
+    <main className="flex min-h-svh flex-col justify-between px-4 py-6 md:px-8">
+      <div className="flex items-baseline justify-between">
+        <Link href="/" className="display text-sm tracking-normal md:text-base">
+          MGC<sup>®</sup> Studio
+        </Link>
+        <p className="label">(Get in touch)</p>
+      </div>
 
-        <div className="space-y-3">
-          <h1 className="text-sm font-medium tracking-widest text-zinc-500 uppercase">
-            Get in touch
-          </h1>
-          <Link03
-            href="mailto:reachmgcstudio@gmail.com"
-            className="inline-flex font-sans text-2xl font-medium tracking-tight text-white sm:text-3xl"
-          >
-            reachmgcstudio@gmail.com
-          </Link03>
-        </div>
+      <div className="py-20">
+        <p className="label text-muted-foreground">(Say hello)</p>
+        <a
+          href="mailto:reachmgcstudio@gmail.com?subject=Hello%20MGC%20Studio"
+          className="group hover:text-muted-foreground mt-4 inline-flex flex-wrap items-baseline gap-x-[2vw] text-[8.5vw] leading-[1.02] font-semibold tracking-tight break-all underline decoration-1 underline-offset-8 md:text-[5vw]"
+        >
+          reachmgcstudio@gmail.com
+          <ArrowUpRight
+            className="size-[7vw] self-center transition-transform duration-500 group-hover:translate-x-1 group-hover:-translate-y-1 md:size-[3.5vw]"
+            strokeWidth={1.5}
+          />
+        </a>
+        <p className="text-muted-foreground mt-10 max-w-md leading-relaxed md:text-lg">
+          Whether you have a question, a project idea, or just want to say hello
+          — drop us a line and we&apos;ll take it from there.
+        </p>
+        <a
+          href="https://www.instagram.com/mgcstudio.in"
+          target="_blank"
+          rel="noreferrer"
+          className="border-ink mt-6 inline-flex items-center gap-2 border-b pb-1 text-sm font-semibold tracking-wide uppercase"
+        >
+          Instagram
+          <ArrowUpRight className="size-4" />
+        </a>
+      </div>
 
-        <p className="max-w-sm text-sm leading-relaxed text-zinc-500">
-          We&apos;d love to hear from you. Whether you have a question, a
-          project idea, or just want to say hello — drop us a line.
+      <div className="flex items-baseline justify-between">
+        <Link
+          href="/"
+          className="label inline-flex items-center gap-2 transition-opacity hover:opacity-60"
+        >
+          <ArrowLeft className="size-3.5" /> (Back home)
+        </Link>
+        <p className="label text-muted-foreground">
+          (Kalyan, Maharashtra — IN)
         </p>
       </div>
     </main>
