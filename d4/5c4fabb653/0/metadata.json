@@ -1,0 +1,230 @@
+{
+  "cli_version": "0.10.0",
+  "checkpoint_id": "d45c4fabb653",
+  "session_id": "ses_fc347dd98ffeqkCp82jon54Ds1",
+  "strategy": "manual-commit",
+  "created_at": "2026-08-26T09:08:34.301996659Z",
+  "branch": "pranjal/new-site",
+  "checkpoints_count": 15,
+  "save_step_count": 11,
+  "files_touched": [
+    "DESIGN.md",
+    "app/contact/page.tsx",
+    "app/globals.css",
+    "app/layout.tsx",
+    "app/not-found.tsx",
+    "app/page.tsx",
+    "components/cal-embed.tsx",
+    "components/faq-accordion.tsx",
+    "components/footer-bold.tsx",
+    "components/hero-digital-success.tsx",
+    "components/interior/lightbox.tsx",
+    "components/prsui/accordion.tsx",
+    "components/prsui/link.tsx",
+    "components/prsui/text-annotation.tsx",
+    "components/prsui/typewriter.tsx",
+    "components/services-slideshow.tsx",
+    "components/site/faq.tsx",
+    "components/site/footer.tsx",
+    "components/site/hero.tsx",
+    "components/site/intro.tsx",
+    "components/site/marquee.tsx",
+    "components/site/nav.tsx",
+    "components/site/process.tsx",
+    "components/site/reveal.tsx",
+    "components/site/services.tsx",
+    "components/site/testimonial.tsx",
+    "components/systaliko-ui/slideshow.tsx",
+    "components/systaliko-ui/text-stagger-hover.tsx",
+    "components/systaliko-ui/utils/animation-variants.tsx",
+    "components/systaliko-ui/utils/set-stagger-direction.ts",
+    "components/systaliko-ui/utils/split-text.ts",
+    "components/testimonial10.tsx",
+    "components/timeline-animation.tsx",
+    "components/ui/avatar.tsx",
+    "components/ui/motion-drawer.tsx",
+    "components/ui/skiper-ui/skiper67.tsx",
+    "components/ui/sticky-banner.tsx",
+    "components/ui/timeline-animation.tsx",
+    "components/use-media-query.tsx",
+    "lib/suppress-three-deprecation.ts"
+  ],
+  "agent": "OpenCode",
+  "model": "x-preview-f-free",
+  "turn_id": "b0103d86e442",
+  "session_metrics": {
+    "turn_count": 15
+  },
+  "initial_attribution": {
+    "calculated_at": "2026-08-26T09:08:34.200770968Z",
+    "agent_lines": 0,
+    "agent_removed": 0,
+    "human_added": 0,
+    "human_modified": 121,
+    "human_removed": 3471,
+    "total_committed": 39,
+    "total_lines_changed": 3592,
+    "agent_percentage": 0,
+    "metric_version": 2
+  },
+  "prompt_attributions": [
+    {
+      "checkpoint_number": 1,
+      "user_lines_added": 1150,
+      "user_lines_removed": 3519,
+      "agent_lines_added": 0,
+      "agent_lines_removed": 0,
+      "user_added_per_file": {
+        ".impeccable/config.local.json": 5,
+        "app/contact/page.tsx": 43,
+        "app/globals.css": 78,
+        "app/layout.tsx": 25,
+        "app/not-found.tsx": 18,
+        "app/page.tsx": 22,
+        "components/site/faq.tsx": 111,
+        "components/site/footer.tsx": 136,
+        "components/site/hero.tsx": 112,
+        "components/site/intro.tsx": 72,
+        "components/site/marquee.tsx": 46,
+        "components/site/nav.tsx": 160,
+        "components/site/process.tsx": 59,
+        "components/site/reveal.tsx": 27,
+        "components/site/services.tsx": 181,
+        "components/site/testimonial.tsx": 41,
+        "public/__screenshot-lib.js": 14
+      },
+      "user_removed_per_file": {
+        "app/contact/page.tsx": 21,
+        "app/globals.css": 85,
+        "app/layout.tsx": 42,
+        "app/not-found.tsx": 16,
+        "app/page.tsx": 12,
+        "components/cal-embed.tsx": 30,
+        "components/faq-accordion.tsx": 71,
+        "components/footer-bold.tsx": 81,
+        "components/hero-digital-success.tsx": 242,
+        "components/interior/lightbox.tsx": 723,
+        "components/prsui/accordion.tsx": 348,
+        "components/prsui/link.tsx": 127,
+        "components/prsui/text-annotation.tsx": 104,
+        "components/prsui/typewriter.tsx": 142,
+        "components/services-slideshow.tsx": 111,
+        "components/systaliko-ui/slideshow.tsx": 127,
+        "components/systaliko-ui/text-stagger-hover.tsx": 175,
+        "components/systaliko-ui/utils/animation-variants.tsx": 33,
+        "components/systaliko-ui/utils/set-stagger-direction.ts": 39,
+        "components/systaliko-ui/utils/split-text.ts": 44,
+        "components/testimonial10.tsx": 69,
+        "components/timeline-animation.tsx": 64,
+        "components/ui/avatar.tsx": 109,
+        "components/ui/motion-drawer.tsx": 284,
+        "components/ui/skiper-ui/skiper67.tsx": 243,
+        "components/ui/sticky-banner.tsx": 85,
+        "components/ui/timeline-animation.tsx": 60,
+        "components/use-media-query.tsx": 19,
+        "lib/suppress-three-deprecation.ts": 13
+      }
+    },
+    {
+      "checkpoint_number": 2,
+      "user_lines_added": 0,
+      "user_lines_removed": 0,
+      "agent_lines_added": 0,
+      "agent_lines_removed": 0
+    },
+    {
+      "checkpoint_number": 3,
+      "user_lines_added": 14,
+      "user_lines_removed": 9,
+      "agent_lines_added": 1145,
+      "agent_lines_removed": 3519,
+      "user_added_per_file": {
+        ".impeccable/config.local.json": 5,
+        "app/globals.css": 1,
+        "components/site/footer.tsx": 3,
+        "components/site/hero.tsx": 1,
+        "components/site/intro.tsx": 2,
+        "components/site/services.tsx": 2
+      },
+      "user_removed_per_file": {
+        "app/globals.css": 1,
+        "components/site/footer.tsx": 3,
+        "components/site/hero.tsx": 1,
+        "components/site/intro.tsx": 2,
+        "components/site/services.tsx": 2
+      }
+    },
+    {
+      "checkpoint_number": 4,
+      "user_lines_added": 0,
+      "user_lines_removed": 0,
+      "agent_lines_added": 0,
+      "agent_lines_removed": 0
+    },
+    {
+      "checkpoint_number": 5,
+      "user_lines_added": 5,
+      "user_lines_removed": 0,
+      "agent_lines_added": 1180,
+      "agent_lines_removed": 3519,
+      "user_added_per_file": {
+        ".impeccable/config.local.json": 5
+      }
+    },
+    {
+      "checkpoint_number": 6,
+      "user_lines_added": 0,
+      "user_lines_removed": 0,
+      "agent_lines_added": 0,
+      "agent_lines_removed": 0
+    },
+    {
+      "checkpoint_number": 7,
+      "user_lines_added": 14,
+      "user_lines_removed": 4,
+      "agent_lines_added": 1183,
+      "agent_lines_removed": 3519,
+      "user_added_per_file": {
+        ".impeccable/config.local.json": 5,
+        "components/site/hero.tsx": 9
+      },
+      "user_removed_per_file": {
+        "components/site/hero.tsx": 4
+      }
+    },
+    {
+      "checkpoint_number": 8,
+      "user_lines_added": 0,
+      "user_lines_removed": 0,
+      "agent_lines_added": 0,
+      "agent_lines_removed": 0
+    },
+    {
+      "checkpoint_number": 9,
+      "user_lines_added": 5,
+      "user_lines_removed": 0,
+      "agent_lines_added": 1188,
+      "agent_lines_removed": 3519,
+      "user_added_per_file": {
+        ".impeccable/config.local.json": 5
+      }
+    },
+    {
+      "checkpoint_number": 10,
+      "user_lines_added": 5,
+      "user_lines_removed": 0,
+      "agent_lines_added": 1188,
+      "agent_lines_removed": 3519,
+      "user_added_per_file": {
+        ".impeccable/config.local.json": 5
+      }
+    },
+    {
+      "checkpoint_number": 11,
+      "user_lines_added": 0,
+      "user_lines_removed": 0,
+      "agent_lines_added": 0,
+      "agent_lines_removed": 0
+    }
+  ]
+}
