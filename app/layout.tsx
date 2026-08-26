@@ -1,15 +1,11 @@
 import type { Metadata, Viewport } from 'next';
-import { Plus_Jakarta_Sans, Geist_Mono } from 'next/font/google';
+import { Archivo, Geist_Mono } from 'next/font/google';
 import './globals.css';
-import { suppressThreeClockWarning } from '@/lib/suppress-three-deprecation';
-import { StickyBanner } from '@/components/ui/sticky-banner';
 
-suppressThreeClockWarning();
-
-const jakartaSans = Plus_Jakarta_Sans({
+const archivo = Archivo({
   variable: '--font-sans',
   subsets: ['latin'],
-  weight: ['300', '400', '500', '600', '700', '800'],
+  axes: ['wdth'],
 });
 
 const geistMono = Geist_Mono({
@@ -24,12 +20,11 @@ export const metadata: Metadata = {
     template: '%s | MGC Studio',
   },
   description:
-    'Full-stack digital agency creating captivating web experiences, driving e-commerce growth, and maximizing digital impact.',
+    'Full-stack digital studio creating captivating web experiences, driving e-commerce growth, and maximizing digital impact.',
   keywords: [
     'MGC Studio',
     'MGC Studios',
     'PixelCypher Studio',
-    'PixelCypher Studios',
     'video editing',
     'reels edits',
     'web design',
@@ -44,31 +39,11 @@ export const metadata: Metadata = {
     'motion graphics',
     'web development',
     'UI UX design',
-    'digital identity',
-    'brand identity',
-    'packaging design',
-    'graphic design',
-    'WebGL',
-    'interactive experiences',
-    'video editing',
-    'visual storytelling',
     'creative studio India',
-    // local SEO
     'design studio in Kalyan',
     'design studio in Mumbai',
-    'design studio in Thane',
     'branding agency Kalyan',
-    'branding agency Mumbai',
-    'branding agency Thane',
     'web development Kalyan',
-    'web development Mumbai',
-    'graphic design Kalyan',
-    'graphic design Mumbai',
-    'graphic design Thane',
-    'creative agency Kalyan',
-    'creative agency Mumbai',
-    'creative agency Navi Mumbai',
-    'design studio Maharashtra',
   ],
   creator: 'MGC Studio',
   publisher: 'MGC Studio',
@@ -78,7 +53,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'MGC Studio | Unlocking Digital Success',
     description:
-      'Full-stack digital agency creating captivating web experiences, driving e-commerce growth, and maximizing digital impact.',
+      'Full-stack digital studio creating captivating web experiences, driving e-commerce growth, and maximizing digital impact.',
     type: 'website',
     locale: 'en_US',
     siteName: 'MGC Studio',
@@ -87,7 +62,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'MGC Studio | Unlocking Digital Success',
     description:
-      'Full-stack digital agency creating captivating web experiences, driving e-commerce growth, and maximizing digital impact.',
+      'Full-stack digital studio creating captivating web experiences, driving e-commerce growth, and maximizing digital impact.',
   },
   robots: {
     index: true,
@@ -100,6 +75,7 @@ export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
   viewportFit: 'cover',
+  themeColor: '#f1f0ec',
 };
 
 export default function RootLayout({
@@ -110,18 +86,25 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${jakartaSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${archivo.variable} ${geistMono.variable} h-full`}
     >
-      <body className="flex min-h-full flex-col">
-        <StickyBanner
-          hideOnScroll
-          className="bg-gradient-to-r from-blue-600 to-cyan-500"
-        >
-          <p className="text-sm font-medium text-white">
-            PixelCypherStudio is now{' '}
-            <span className="font-bold">MGC Studio</span>
-          </p>
-        </StickyBanner>
+      <body className="bg-paper text-ink flex min-h-full flex-col">
+        {/* Direction contract
+            THESIS: A monochrome editorial studio site — massive expanded
+            grotesque headlines, paper-and-ink palette, mono meta labels —
+            refusing the gradient-hero/rounded-card agency template.
+            OWN-WORLD: #f1f0ec paper, #141412 ink, zero chroma imagery
+            (global grayscale), hairline rules, Archivo stretched to 125%
+            for display, Geist Mono for parenthetical labels.
+            STORY: MGC Studio is a full-stack digital studio (video, web,
+            e-commerce, growth) in Kalyan, India; visitors scan services,
+            process, one real testimonial, FAQ, then email to start.
+            FIRST VIEWPORT: fixed blend-mode nav; full-bleed grayscale key
+            visual; stacked display headline "UNLOCKING DIGITAL SUCCESS FOR
+            AMBITIOUS BRANDS" overlapping it; email CTA; grounded stats row.
+            FORM: brief-pinned world (bymonolog.com reference); no seed roll.
+            FINISH: unreviewed and undocumented is unfinished; this build
+            ends with the finish review, the verdict, and DESIGN.md. */}
         {children}
       </body>
     </html>

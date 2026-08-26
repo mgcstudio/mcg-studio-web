@@ -2,29 +2,33 @@ import Link from 'next/link';
 
 export default function NotFound() {
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center bg-zinc-950 px-4 font-sans">
-      <div className="flex flex-col items-center gap-8 text-center">
-        <div className="space-y-3">
-          <h1 className="text-5xl font-bold tracking-tight text-white sm:text-6xl">
-            404
-          </h1>
-          <p className="text-xl font-medium text-zinc-400 sm:text-2xl">
-            Either <span className="text-white">we 🤦‍♂️</span> messed up or <br />
-            <span className="text-white">U 🫵</span> jusst Lost
-          </p>
-        </div>
+    <main className="flex min-h-svh flex-col justify-between px-4 py-6 md:px-8">
+      <div className="flex items-baseline justify-between">
+        <Link href="/" className="display text-sm tracking-normal md:text-base">
+          MGC<sup>®</sup> Studio
+        </Link>
+        <p className="label">(404)</p>
+      </div>
 
-        <p className="max-w-sm text-sm leading-relaxed text-zinc-500">
-          The page doesn&apos;t exist or something went wrong on our end.
+      <div className="py-16">
+        <h1 className="display text-outline text-[38vw] leading-none md:text-[24vw]">
+          404
+        </h1>
+        <p className="mt-6 max-w-md text-lg font-medium tracking-tight text-pretty md:text-xl">
+          This page doesn&apos;t exist — either we messed up, or you just got
+          lost.
         </p>
-
         <Link
           href="/"
-          className="inline-flex items-center gap-2 rounded-full border border-zinc-800 bg-zinc-900 px-6 py-3 text-sm font-medium text-zinc-100 transition-colors hover:bg-zinc-800"
+          className="bg-ink text-paper mt-8 inline-block rounded-full px-6 py-3.5 text-sm font-semibold tracking-wide uppercase transition-opacity hover:opacity-85"
         >
-          Go back home
+          Back home
         </Link>
       </div>
+
+      <p className="label text-muted-foreground">
+        『 Unlocking digital success 』
+      </p>
     </main>
   );
 }
